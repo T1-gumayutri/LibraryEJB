@@ -1,0 +1,12 @@
+com\library\config\DataInitializer.class
+com\library\service\BorrowingSession.class
+com\library\service\OverdueNotificationMDB.class
+com\library\service\LibraryConfig.class
+com\library\entity\BorrowRecord.class
+com\mycompany\libraryejb\JakartaRestConfiguration.class
+com\library\service\BorrowingService.class
+com\library\entity\Book.class
+com\mycompany\libraryejb\resources\JakartaEE11Resource.class
+com\library\entity\Reader.class
+com\library\rest\JAXRSConfiguration.class
+com\library\rest\LibraryResource.class

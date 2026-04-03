@@ -1,0 +1,12 @@
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\config\DataInitializer.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\entity\Book.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\entity\BorrowRecord.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\entity\Reader.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\rest\JAXRSConfiguration.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\rest\LibraryResource.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\service\BorrowingService.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\service\BorrowingSession.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\service\LibraryConfig.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\library\service\OverdueNotificationMDB.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\mycompany\libraryejb\JakartaRestConfiguration.java
+C:\Users\Admin\Documents\NetBeansProjects\LibraryEJB\src\main\java\com\mycompany\libraryejb\resources\JakartaEE11Resource.java
